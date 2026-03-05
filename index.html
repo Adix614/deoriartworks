@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEORI ARTOWRKS | Premium Tattoo Studio</title>
+    <meta name="description"
+        content="DEORI ARTOWRKS represents the pinnacle of tattoo artistry. Custom designs, world-class artists, and a premium studio experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Pirata+One&family=Sacramento&family=Galada&family=UnifrakturMaguntia&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">DEORI ARTOWRKS</div>
+        <nav class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#gallery">Works</a>
+            <a href="#artists">Artists</a>
+            <a href="#booking">Booking</a>
+            <a href="#aftercare">Aftercare</a>
+            <a href="#reviews">Reviews</a>
+        </nav>
+        <button class="mobile-menu-btn" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in">আমাৰ ষ্টুডিঅ’ত অসাধাৰণ টেটুৰ অভিজ্ঞতা ল’বলৈ আহক।</h1>
+                <p class="fade-in-delayed">Tattoo is what links persons to emotions.</p>
+                <div class="hero-actions fade-in-delayed">
+                    <a href="#booking" class="btn btn-primary">Book Consultation</a>
+                    <a href="#gallery" class="btn btn-secondary">Explore Works</a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Artists' Works Gallery -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2 class="section-title">The Portfolio</h2>
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Styles</button>
+                    <button class="filter-btn" data-filter="realism">Realism</button>
+                    <button class="filter-btn" data-filter="traditional">Traditional</button>
+                    <button class="filter-btn" data-filter="minimalist">Minimalist</button>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="traditional">
+                        <img src="assets/trad_1.jpg" alt="Traditional Tattoo by DEORI ARTOWRKS">
+                    </div>
+                    <div class="gallery-item" data-category="traditional">
+                        <img src="assets/trad_2.jpg" alt="Traditional Tattoo by DEORI ARTOWRKS">
+                    </div>
+                    <div class="gallery-item" data-category="traditional">
+                        <img src="assets/trad_3.jpg" alt="Traditional Tattoo by DEORI ARTOWRKS">
+                    </div>
+                    <div class="gallery-item" data-category="minimalist">
+                        <img src="assets/min_1.jpg" alt="Minimalist Tattoo by DEORI ARTOWRKS">
+                    </div>
+                    <!-- Keeping some placeholder realism items for variety -->
+                    <div class="gallery-item" data-category="realism">
+                        <img src="https://images.unsplash.com/photo-1550537687-c91072c4792d?q=80&w=800"
+                            alt="Realism Tattoo">
+                    </div>
+                    <div class="gallery-item" data-category="realism">
+                        <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?q=80&w=800"
+                            alt="Black and Grey Realism">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artist Profiles -->
+        <section id="artists" class="artists">
+            <div class="container">
+                <h2 class="section-title">Our Resident Artists</h2>
+                <div class="artist-cards">
+                    <div class="artist-card">
+                        <div class="artist-img">
+                            <img src="assets/dasoni.jpg" alt="Artist DASONI">
+                        </div>
+                        <div class="artist-info">
+                            <h3>DASONI</h3>
+                            <p class="specialty">Master of Minimalist & Fine Line</p>
+                            <p class="bio">Expert in the beauty of simplicity. Specializes in delicate geometric and
+                                ornamental art.</p>
+                            <a href="#booking" class="btn-text">Request session &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="artist-card">
+                        <div class="artist-img">
+                            <img src="assets/saikiani.jpg" alt="Artist SAIKIANI">
+                        </div>
+                        <div class="artist-info">
+                            <h3>SAIKIANI</h3>
+                            <p class="specialty">Traditional & Neo-Traditional</p>
+                            <p class="bio">Veteran in bold lines and vibrant colors. Brings a modern edge to classic
+                                techniques.</p>
+                            <a href="#booking" class="btn-text">Request session &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="artist-card">
+                        <div class="artist-img">
+                            <img src="assets/phukononi.jpg" alt="Artist PHUKONONI">
+                        </div>
+                        <div class="artist-info">
+                            <h3>PHUKONONI</h3>
+                            <p class="specialty">Geometric & Dotwork</p>
+                            <p class="bio">Master of intricate patterns and stippling. Transforms complex geometry into
+                                permanent art.</p>
+                            <a href="#booking" class="btn-text">Request session &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="artist-card">
+                        <div class="artist-img">
+                            <img src="assets/deorini.jpg" alt="Artist DEORINI">
+                        </div>
+                        <div class="artist-info">
+                            <h3>DEORINI</h3>
+                            <p class="specialty">Master of Hyper-Realism</p>
+                            <p class="bio">Expert in anatomical realism and portraiture. Known for depth and lifelike
+                                textures.</p>
+                            <a href="#booking" class="btn-text">Request session &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking System -->
+        <section id="booking" class="booking">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-text">
+                        <h2 class="section-title">Reserve Your Seat</h2>
+                        <p>We work exclusively by appointment to ensure every client receives undivided attention and
+                            care.</p>
+                        <div class="contact-mini">
+                            <p><strong>Location:</strong> 123 Arts District, Creative City</p>
+                            <p><strong>Hours:</strong> Tue - Sat, 11am - 8pm</p>
+                        </div>
+                    </div>
+                    <form class="booking-form" id="bookingForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="artist-select" required>
+                                <option value="" disabled selected>Select Artist</option>
+                                <option value="deorini">DEORINI</option>
+                                <option value="saikiani">SAIKIANI</option>
+                                <option value="dasoni">DASONI</option>
+                                <option value="phukononi">PHUKONONI</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="idea" placeholder="Describe your tattoo idea..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aftercare Instructions -->
+        <section id="aftercare" class="aftercare">
+            <div class="container">
+                <h2 class="section-title">The Healing Process</h2>
+                <div class="aftercare-grid">
+                    <div class="aftercare-card">
+                        <span class="step-num">01</span>
+                        <h3>Cleanse</h3>
+                        <p>Wash your tattoo twice a day with unscented, antimicrobial soap and lukewarm water.</p>
+                    </div>
+                    <div class="aftercare-card">
+                        <span class="step-num">02</span>
+                        <h3>Moisturize</h3>
+                        <p>Apply a thin layer of therapist-recommended ointment after washing. Do not over-saturate.</p>
+                    </div>
+                    <div class="aftercare-card">
+                        <span class="step-num">03</span>
+                        <h3>Protect</h3>
+                        <p>Avoid direct sunlight, swimming, and restrictive clothing for at least 14 days.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Reviews -->
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2 class="section-title">Client Experiences</h2>
+                <div class="reviews-slider">
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The level of detail and professionalism at DEORI ARTOWRKS is unmatched. DEORINI turned my
+                            vague idea into a masterpiece."</p>
+                        <span class="client-name">— Alex Rivera</span>
+                    </div>
+                    <div class="review-card" style="margin-top: 2rem;">
+                        <div class="stars">★★★★★</div>
+                        <p>"Marcus is a legend. The colors on my sleeve are still vibrant after 3 years. Best studio in
+                            the city, hands down."</p>
+                        <span class="client-name">— Sarah Jenkins</span>
+                    </div>
+                    <div class="review-card" style="margin-top: 2rem;">
+                        <div class="stars">★★★★★</div>
+                        <p>"Incredible fine line work by Elena. The studio is pristine, and the atmosphere is so
+                            welcoming and artistic."</p>
+                        <span class="client-name">— Michael Chen</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">DEORI ARTOWRKS</div>
+                    <p>Elevating the art of permanent expression.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Social</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                    <a href="#">Pinterest</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DEORI ARTOWRKS Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
